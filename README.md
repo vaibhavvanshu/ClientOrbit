@@ -1,2 +1,24 @@
-# ClientOrbit
-An AI-powered CRM platform with secure role-based access, transactional lead conversion, concurrency control using optimistic locking, Redis-backed caching, semantic document search using RAG, and ML-based lead scoring.
+# ClientOrbit CRM
+
+A full-stack AI-powered CRM platform built with:
+
+- Spring Boot
+- React + TypeScript
+- PostgreSQL
+- Redis
+- Docker
+- JWT Authentication
+
+## Project Structure
+
+```
+ClientOrbit/
+├── backend/
+├── frontend/
+├── docs/
+└── docker-compose.yml
+```
+
+## Status
+
+🚧 In Development
