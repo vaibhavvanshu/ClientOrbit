@@ -1,0 +1,52 @@
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+
+
+
+import EditCustomerPage from "../pages/EditCustomerPage";
+import CustomersPage from "../pages/CustomersPage";
+import AddCustomerPage from "../pages/AddCustomerPage";
+import LoginPage from "../pages/LoginPage";
+import RegisterPage from "../pages/RegisterPage";
+import DashboardPage from "../pages/DashboardPage";
+
+function AppRoutes() {
+    return (
+        <BrowserRouter>
+            <Routes>
+
+                <Route
+                    path="/"
+                    element={<LoginPage />}
+                />
+
+                <Route
+                    path="/register"
+                    element={<RegisterPage />}
+                />
+
+                <Route
+                    path="/dashboard"
+                    element={<DashboardPage />}
+                />
+
+                <Route
+                    path="/customers"
+                    element={<CustomersPage />}
+                />
+
+                <Route
+                    path="/customers/new"
+                    element={<AddCustomerPage />}
+                />
+
+                <Route
+                    path="/customers/edit/:id"
+                    element={<EditCustomerPage />}
+                />
+
+            </Routes>
+        </BrowserRouter>
+    );
+}
+
+export default AppRoutes;
