@@ -1,7 +1,9 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 
 
-
+import LeadsPage from "../pages/LeadsPage";
+import AddLeadPage from "../pages/AddLeadPage";
+import EditLeadPage from "../pages/EditLeadPage";
 import EditCustomerPage from "../pages/EditCustomerPage";
 import CustomersPage from "../pages/CustomersPage";
 import AddCustomerPage from "../pages/AddCustomerPage";
@@ -42,6 +44,20 @@ function AppRoutes() {
                 <Route
                     path="/customers/edit/:id"
                     element={<EditCustomerPage />}
+                />
+                <Route
+                    path="/leads"
+                    element={<LeadsPage />}
+                />
+
+                <Route
+                    path="/leads/new"
+                    element={<AddLeadPage />}
+                />
+
+                <Route
+                    path="/leads/edit/:id"
+                    element={<EditLeadPage />}
                 />
 
             </Routes>

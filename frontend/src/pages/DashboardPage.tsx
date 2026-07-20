@@ -18,6 +18,12 @@ function DashboardPage() {
                 Customers
             </button>
 
+            <button
+                onClick={() => navigate("/leads")}
+            >
+                Manage Leads
+            </button>
+
         </div>
 
     );
