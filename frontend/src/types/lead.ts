@@ -39,23 +39,45 @@ export interface LeadRequest {
 export interface LeadResponse {
 
     id: number;
+
     companyName: string;
+
     contactName: string;
+
     email: string;
+
     phone: string;
+
     industry: string;
+
     leadSource: LeadSource;
+
     priority: LeadPriority;
+
     stage: LeadStage;
+
     estimatedValue: number;
+
+    assignedTo?: number;
+
+    assignedToName?: string;
+
+    customerId?: number;
+
     notes: string;
 
+    createdBy: string;
+
+    updatedBy?: string;
+
+    createdAt: string;
+
+    updatedAt?: string;
 }
 
 export interface AssignLeadRequest {
 
     assignedTo: number;
-
 }
 
 export interface UpdateLeadStageRequest {

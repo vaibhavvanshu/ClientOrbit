@@ -99,6 +99,14 @@ function LeadsPage() {
                         <td>
 
                             <button
+                                onClick={() => navigate(`/leads/${lead.id}`)}
+                            >
+                                View
+                            </button>
+
+                            {" "}
+
+                            <button
                                 onClick={() =>
                                     navigate(`/leads/edit/${lead.id}`)
                                 }

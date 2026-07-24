@@ -282,6 +282,14 @@ public class LeadService {
                                 ? lead.getAssignedTo().getId()
                                 : null
                 )
+
+                .assignedToName(
+                        lead.getAssignedTo() != null
+                                ? lead.getAssignedTo().getFirstName()
+                                  + " "
+                                  + lead.getAssignedTo().getLastName()
+                                : null
+                )
                 .customerId(lead.getCustomerId())
                 .notes(lead.getNotes())
                 .createdBy(lead.getCreatedBy())

@@ -1,7 +1,3 @@
-
-/**
- * @author ivek5
- **/
 package com.clientorbit.lead.dto;
 
 import com.clientorbit.lead.entity.LeadPriority;
@@ -39,6 +35,9 @@ public class LeadResponse {
 
     private Long assignedTo;
 
+    // NEW
+    private String assignedToName;
+
     private Long customerId;
 
     private String notes;
@@ -50,5 +49,4 @@ public class LeadResponse {
     private LocalDateTime createdAt;
 
     private LocalDateTime updatedAt;
-
 }
